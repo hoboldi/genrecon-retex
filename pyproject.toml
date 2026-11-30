@@ -4,7 +4,9 @@ version = "0.1.0"
 description = "Iterative text-guided retexturing of GenRecon scene reconstructions"
 # >=3.10 so the package also installs into GenRecon's conda env (Python 3.10) on the cluster.
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "huggingface-hub>=1.0",
+]
 
 [build-system]
 requires = ["uv_build>=0.8,<0.10"]

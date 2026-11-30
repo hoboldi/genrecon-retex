@@ -16,6 +16,8 @@ Format: `- [ ] <what needs citing> — where it's used — source (if known)`
 - [ ] RePaint masking (RoomPainter stage 2) — presentation-11.19 slides 10, 13 (short cite only) — Lugmayr et al., "RePaint: Inpainting using Denoising Diffusion Probabilistic Models", CVPR 2022
 - [ ] Telea inpainting (RoomTex sparse holes) — presentation-11.19 slides 6, 13 (short cite only) — Telea, "An Image Inpainting Technique Based on the Fast Marching Method", J. Graphics Tools 9(1), 2004
 - [ ] Canny edge detector (RoomTex misalignment removal) — presentation-11.19 slides 6, 13 (short cite only) — Canny, "A Computational Approach to Edge Detection", IEEE TPAMI 1986
+- [ ] SceneSmith example scenes dataset (input scenes; Room + House subsets) — scripts/download_scenesmith.sh, any experiments run on it — SceneSmith paper, arXiv:2602.09153 (authors/venue TBD); dataset `nepfaff/scenesmith-example-scenes` on Hugging Face, Apache-2.0
+- [ ] SceneEval benchmark (source of SceneSmith prompts 0–99, in `text_prompt_annotations.csv`) — only if we use those prompts — 3dlg-hcvc/SceneEval (MIT); paper TBD
 - [ ] Final venues of RoomTex and RoomPainter: Zotero only has the arXiv versions, so the slides cite arXiv — presentation-11.19 slides 5, 9, 13 — check the published versions and update the references
 
 ## Done
