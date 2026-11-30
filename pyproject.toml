@@ -1,12 +1,22 @@
 [project]
 name = "genrecon-retex"
 version = "0.1.0"
-requires-python = ">=3.13"
+description = "Iterative text-guided retexturing of GenRecon scene reconstructions"
+# >=3.10 so the package also installs into GenRecon's conda env (Python 3.10) on the cluster.
+requires-python = ">=3.10"
 dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.8,<0.10"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "retex"
 
 [dependency-groups]
 presentations = [
-    "manim>=0.22.1",
+    # Presentations are built locally only; manim needs Python >=3.11.
+    "manim>=0.22.1; python_version >= '3.11'",
 ]
 
 [tool.uv]

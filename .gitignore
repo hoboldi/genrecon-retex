@@ -7,3 +7,12 @@ __pycache__/
 .DS_Store
 .vscode/
 .idea/
+
+# Data and run outputs (large, git-ignored; folders kept via .gitkeep)
+data/*
+!data/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Notebooks
+.ipynb_checkpoints/
