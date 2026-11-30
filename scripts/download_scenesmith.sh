@@ -5,6 +5,7 @@
 #SBATCH --time=06:00:00
 #SBATCH --output=logs/%x_%j.out
 set -euo pipefail
+source "$HOME/genrecon-retex/.venv/bin/activate"
 DEST=${DEST:-/cluster/vc16/$USER/scenesmith}
 
 # Download everything
