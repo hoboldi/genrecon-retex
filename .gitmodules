@@ -1,0 +1,3 @@
+[submodule "GenRecon"]
+	path = GenRecon
+	url = https://github.com/kasothaphie/GenRecon.git

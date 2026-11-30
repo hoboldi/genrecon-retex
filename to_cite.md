@@ -16,6 +16,8 @@ Format: `- [ ] <what needs citing> — where it's used — source (if known)`
 - [ ] RePaint masking (RoomPainter stage 2) — presentation-11.19 slides 10, 13 (short cite only) — Lugmayr et al., "RePaint: Inpainting using Denoising Diffusion Probabilistic Models", CVPR 2022
 - [ ] Telea inpainting (RoomTex sparse holes) — presentation-11.19 slides 6, 13 (short cite only) — Telea, "An Image Inpainting Technique Based on the Fast Marching Method", J. Graphics Tools 9(1), 2004
 - [ ] Canny edge detector (RoomTex misalignment removal) — presentation-11.19 slides 6, 13 (short cite only) — Canny, "A Computational Approach to Edge Detection", IEEE TPAMI 1986
+- [ ] GenRecon (code base, added as the `GenRecon/` submodule; Trellis.2 prior, projection-based conditioning, chunked scene generation) — project code — Schmid, von Lützow, Hladký, Dai, Nießner, "GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction", arXiv:2605.23888, 2026; code: https://github.com/kasothaphie/GenRecon
+- [ ] Trellis.2 (generative 3D prior used by GenRecon) — project code via `GenRecon/` — source not yet looked up
 - [ ] Final venues of RoomTex and RoomPainter: Zotero only has the arXiv versions, so the slides cite arXiv — presentation-11.19 slides 5, 9, 13 — check the published versions and update the references
 
 ## Done
