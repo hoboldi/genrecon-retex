@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" width="560" height="380" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6d6b67"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E34948"/></marker>
+<marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f7e5c"/></marker>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ecebe6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#a5a49a" stroke-width="3"/></pattern>
+<pattern id="hatch-light" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#f8f7f3"/><line x1="0" y1="0" x2="0" y2="10" stroke="#e1e0d9" stroke-width="3"/></pattern>
+<pattern id="alt" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#cfe9df"/><rect width="6" height="12" fill="#0f7e5c"/></pattern>
+</defs>
+<rect x="10" y="10" width="540" height="360" rx="6" fill="url(#hatch-light)" stroke="#898781" stroke-width="1.5"/>
+<path d="M280,45 A150,150 0 0 0 280,345 A75,150 0 0 1 280,45 Z" fill="#B4B2A9"/>
+<path d="M280,45 A75,150 0 0 0 280,345 A39,150 0 0 0 280,45 Z" fill="#EF9F27"/>
+<path d="M280,45 A39,150 0 0 1 280,345 A150,150 0 0 0 280,45 Z" fill="#3987E5"/>
+<path d="M130,195 A150,30.0 0 0 0 430,195" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/>
+<circle cx="280" cy="195" r="150" fill="none" stroke="#2c2c2a" stroke-width="2"/>
+<text x="166" y="182" font-size="18" text-anchor="middle" font-weight="bold" fill="#2c2c2a" >Keep</text>
+<text x="262" y="182" font-size="18" text-anchor="middle" font-weight="bold" fill="#2c2c2a" >Update</text>
+<text x="374" y="182" font-size="18" text-anchor="middle" font-weight="bold" fill="#fff" >New</text>
+<rect x="22" y="22" width="112" height="30" rx="5" fill="#fff" stroke="#d2d1c7"/>
+<text x="78" y="43" font-size="17" text-anchor="middle" font-weight="bold" fill="#6d6b67" >Ignore</text>
+</svg>

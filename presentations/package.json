@@ -1,0 +1,17 @@
+{
+  "name": "genrecon-retex-presentations",
+  "version": "1.0.0",
+  "description": "Marp slides and Manim animations",
+  "scripts": {
+    "anim": "cd animations && uv run manim render -qh",
+    "slides": "marp",
+    "watch": "marp --watch",
+    "preview": "marp --server slides",
+    "pdf": "marp --pdf --allow-local-files",
+    "build": "marp && marp --pdf --allow-local-files"
+  },
+  "devDependencies": {
+    "@marp-team/marp-cli": "^4.5.1"
+  },
+  "private": true
+}

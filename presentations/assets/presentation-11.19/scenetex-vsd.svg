@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 330" width="1150" height="330" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6d6b67"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E34948"/></marker>
+<marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f7e5c"/></marker>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ecebe6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#a5a49a" stroke-width="3"/></pattern>
+<pattern id="hatch-light" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#f8f7f3"/><line x1="0" y1="0" x2="0" y2="10" stroke="#e1e0d9" stroke-width="3"/></pattern>
+<pattern id="alt" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#cfe9df"/><rect width="6" height="12" fill="#0f7e5c"/></pattern>
+</defs>
+<rect x="20" y="30" width="200" height="84" rx="8" fill="#F3F2EC" stroke="#B4B2A9" stroke-width="1.6"/><text x="120.0" y="64.52" font-size="19" text-anchor="middle" font-weight="bold" fill="#2c2c2a" >Random camera</text><text x="120.0" y="91.64" font-size="16" text-anchor="middle" font-weight="normal" fill="#444441" >1 of 5,000 views</text>
+<rect x="265" y="30" width="260" height="84" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.6"/><text x="395.0" y="64.52" font-size="19" text-anchor="middle" font-weight="bold" fill="#2c2c2a" >Render via the field</text><text x="395.0" y="91.64" font-size="16" text-anchor="middle" font-weight="normal" fill="#444441" >768 × 768 RGB image</text>
+<rect x="570" y="30" width="250" height="84" rx="8" fill="#F3F2EC" stroke="#B4B2A9" stroke-width="1.6"/><text x="695.0" y="64.52" font-size="19" text-anchor="middle" font-weight="bold" fill="#2c2c2a" >Encode + add noise</text><text x="695.0" y="91.64" font-size="16" text-anchor="middle" font-weight="normal" fill="#444441" >+ prompt + depth map</text>
+<path d="M220,72 H259" fill="none" stroke="#6d6b67" stroke-width="2" marker-end="url(#a)"/>
+<path d="M525,72 H564" fill="none" stroke="#6d6b67" stroke-width="2" marker-end="url(#a)"/>
+<rect x="870" y="8" width="260" height="84" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.6"/><text x="1000.0" y="31.639999999999993" font-size="18" text-anchor="middle" font-weight="bold" fill="#2c2c2a" >Frozen SD + ControlNet</text><text x="1000.0" y="58.75999999999999" font-size="16" text-anchor="middle" font-weight="normal" fill="#444441" >noise as in real images</text><text x="1000.0" y="79.88" font-size="16" text-anchor="middle" font-weight="normal" fill="#444441" >of this prompt + depth</text>
+<rect x="870" y="118" width="260" height="84" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.6"/><text x="1000.0" y="141.64" font-size="18" text-anchor="middle" font-weight="bold" fill="#2c2c2a" >LoRA copy</text><text x="1000.0" y="168.76" font-size="16" text-anchor="middle" font-weight="normal" fill="#444441" >noise as in the current</text><text x="1000.0" y="189.88" font-size="16" text-anchor="middle" font-weight="normal" fill="#444441" >renders (fine-tuned on them)</text>
+<path d="M820,72 H845 V50 H864" fill="none" stroke="#6d6b67" stroke-width="2" marker-end="url(#a)"/>
+<path d="M845,72 V160 H864" fill="none" stroke="#6d6b67" stroke-width="2" marker-end="url(#a)"/>
+<rect x="570" y="250" width="560" height="70" rx="8" fill="#F3F2EC" stroke="#B4B2A9" stroke-width="1.6"/><text x="850.0" y="277.52" font-size="19" text-anchor="middle" font-weight="bold" fill="#2c2c2a" >VSD update</text><text x="850.0" y="304.64" font-size="16" text-anchor="middle" font-weight="normal" fill="#444441" >weighted difference of the two noise predictions</text>
+<path d="M1130,50 H1144 V285 H1136" fill="none" stroke="#6d6b67" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1130,160 H1144" fill="none" stroke="#6d6b67" stroke-width="2"/>
+<path d="M566,285 H395 V120" fill="none" stroke="#E34948" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#ar)"/>
+<text x="385" y="214.0" font-size="15" text-anchor="end" font-weight="normal" fill="#a32d2d" >gradients into grids,</text><text x="385" y="233.5" font-size="15" text-anchor="end" font-weight="normal" fill="#a32d2d" >attention and MLP</text>
+<text x="20" y="172.0" font-size="16" text-anchor="start" font-weight="normal" fill="#444441" >× 30,000 iterations,</text><text x="20" y="192.8" font-size="16" text-anchor="start" font-weight="normal" fill="#444441" >one random view each</text>
+<text x="20" y="262.0" font-size="16" text-anchor="start" font-weight="normal" fill="#6d6b67" >afterwards: query every</text><text x="20" y="282.8" font-size="16" text-anchor="start" font-weight="normal" fill="#6d6b67" >texel → 4096² texture</text>
+</svg>

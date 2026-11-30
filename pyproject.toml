@@ -1,0 +1,13 @@
+[project]
+name = "genrecon-retex"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+presentations = [
+    "manim>=0.22.1",
+]
+
+[tool.uv]
+default-groups = ["presentations"]

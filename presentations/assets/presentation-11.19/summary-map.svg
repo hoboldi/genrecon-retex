@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 440" width="620" height="440" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6d6b67"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E34948"/></marker>
+<marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f7e5c"/></marker>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ecebe6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#a5a49a" stroke-width="3"/></pattern>
+<pattern id="hatch-light" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#f8f7f3"/><line x1="0" y1="0" x2="0" y2="10" stroke="#e1e0d9" stroke-width="3"/></pattern>
+<pattern id="alt" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#cfe9df"/><rect width="6" height="12" fill="#0f7e5c"/></pattern>
+</defs>
+<line x1="340" y1="30" x2="340" y2="380" stroke="#e1e0d9" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="80" y1="205" x2="600" y2="205" stroke="#e1e0d9" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M80,380 H600" fill="none" stroke="#444441" stroke-width="2" marker-end="url(#a)"/>
+<path d="M80,380 V30" fill="none" stroke="#444441" stroke-width="2" marker-end="url(#a)"/>
+<text x="80" y="404" font-size="15" text-anchor="start" font-weight="normal" fill="#6d6b67" >one view after another</text>
+<text x="600" y="404" font-size="15" text-anchor="end" font-weight="normal" fill="#6d6b67" >all views jointly</text>
+<text x="340" y="430" font-size="16" text-anchor="middle" font-weight="bold" fill="#2c2c2a" >how views are combined</text>
+<text x="40" y="205" font-size="16" text-anchor="middle" font-weight="bold" fill="#2c2c2a" transform="rotate(-90 40 205)">time per scene</text>
+<text x="64" y="374" font-size="15" text-anchor="start" font-weight="normal" fill="#6d6b67" transform="rotate(-90 64 374)">minutes</text>
+<text x="64" y="34" font-size="15" text-anchor="end" font-weight="normal" fill="#6d6b67" transform="rotate(-90 64 34)">hours</text>
+<circle cx="130" cy="335" r="11" fill="#2a78d6" stroke="#fff" stroke-width="2.5"/>
+<text x="148" y="332" font-size="18" text-anchor="start" font-weight="bold" fill="#2a78d6" >Text2Tex</text>
+<text x="148" y="352" font-size="14" text-anchor="start" font-weight="normal" fill="#6d6b67" >single mesh</text>
+<circle cx="220" cy="262" r="11" fill="#c25124" stroke="#fff" stroke-width="2.5"/>
+<text x="238" y="259" font-size="18" text-anchor="start" font-weight="bold" fill="#c25124" >RoomTex</text>
+<text x="238" y="279" font-size="14" text-anchor="start" font-weight="normal" fill="#6d6b67" >room shell + objects, panorama</text>
+<circle cx="500" cy="330" r="11" fill="#0f7e5c" stroke="#fff" stroke-width="2.5"/>
+<text x="482" y="327" font-size="18" text-anchor="end" font-weight="bold" fill="#0f7e5c" >RoomPainter</text>
+<text x="482" y="347" font-size="14" text-anchor="end" font-weight="normal" fill="#6d6b67" >room, then each object</text>
+<circle cx="520" cy="90" r="11" fill="#6250d6" stroke="#fff" stroke-width="2.5"/>
+<text x="502" y="87" font-size="18" text-anchor="end" font-weight="bold" fill="#6250d6" >SceneTex</text>
+<text x="502" y="107" font-size="14" text-anchor="end" font-weight="normal" fill="#6d6b67" >one field, instance-aware</text>
+</svg>

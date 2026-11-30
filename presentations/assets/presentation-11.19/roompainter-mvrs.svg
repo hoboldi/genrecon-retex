@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 382" width="1150" height="382" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6d6b67"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E34948"/></marker>
+<marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f7e5c"/></marker>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ecebe6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#a5a49a" stroke-width="3"/></pattern>
+<pattern id="hatch-light" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#f8f7f3"/><line x1="0" y1="0" x2="0" y2="10" stroke="#e1e0d9" stroke-width="3"/></pattern>
+<pattern id="alt" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#cfe9df"/><rect width="6" height="12" fill="#0f7e5c"/></pattern>
+</defs>
+<circle cx="180" cy="172" r="122" fill="none" stroke="#d2d1c7" stroke-width="1.5" stroke-dasharray="4 5"/>
+<rect x="125" y="132" width="110" height="36" fill="url(#hatch)"/>
+<rect x="125" y="168" width="110" height="44" fill="#6b8fb3"/>
+<rect x="125" y="132" width="110" height="80" rx="4" fill="none" stroke="#2c2c2a" stroke-width="2"/>
+<text x="180" y="196" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff" >stage-1 paint</text>
+<line x1="180.0" y1="50.0" x2="180.0" y2="74.0" stroke="#0f7e5c" stroke-width="2.5" marker-end="url(#at)"/>
+<circle cx="180.0" cy="50.0" r="6.5" fill="#0f7e5c"/>
+<line x1="258.4" y1="78.5" x2="243.0" y2="96.9" stroke="#0f7e5c" stroke-width="2.5" marker-end="url(#at)"/>
+<circle cx="258.4" cy="78.5" r="6.5" fill="#0f7e5c"/>
+<line x1="300.1" y1="150.8" x2="276.5" y2="155.0" stroke="#0f7e5c" stroke-width="2.5" marker-end="url(#at)"/>
+<circle cx="300.1" cy="150.8" r="6.5" fill="#0f7e5c"/>
+<line x1="285.7" y1="233.0" x2="264.9" y2="221.0" stroke="#0f7e5c" stroke-width="2.5" marker-end="url(#at)"/>
+<circle cx="285.7" cy="233.0" r="6.5" fill="#0f7e5c"/>
+<line x1="221.7" y1="286.6" x2="213.5" y2="264.1" stroke="#0f7e5c" stroke-width="2.5" marker-end="url(#at)"/>
+<circle cx="221.7" cy="286.6" r="6.5" fill="#0f7e5c"/>
+<line x1="138.3" y1="286.6" x2="146.5" y2="264.1" stroke="#0f7e5c" stroke-width="2.5" marker-end="url(#at)"/>
+<circle cx="138.3" cy="286.6" r="6.5" fill="#0f7e5c"/>
+<line x1="74.3" y1="233.0" x2="95.1" y2="221.0" stroke="#0f7e5c" stroke-width="2.5" marker-end="url(#at)"/>
+<circle cx="74.3" cy="233.0" r="6.5" fill="#0f7e5c"/>
+<line x1="59.9" y1="150.8" x2="83.5" y2="155.0" stroke="#0f7e5c" stroke-width="2.5" marker-end="url(#at)"/>
+<circle cx="59.9" cy="150.8" r="6.5" fill="#0f7e5c"/>
+<line x1="101.6" y1="78.5" x2="117.0" y2="96.9" stroke="#0f7e5c" stroke-width="2.5" marker-end="url(#at)"/>
+<circle cx="101.6" cy="78.5" r="6.5" fill="#0f7e5c"/>
+<text x="180" y="326" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >object rendered alone,</text>
+<text x="180" y="346" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >9 cameras (12 for the room frame)</text>
+<rect x="30" y="362" width="22" height="16" fill="url(#hatch)" stroke="#a5a49a"/>
+<text x="60" y="375" font-size="15" text-anchor="start" font-weight="normal" fill="#444441" >hole: no centre camera saw it (P = 0)</text>
+<text x="400" y="24" font-size="17" text-anchor="start" font-weight="bold" fill="#2c2c2a" >Every step, all of this object’s views in parallel</text>
+<rect x="400" y="40" width="170" height="90" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.6"/><text x="485.0" y="67.96000000000001" font-size="18" text-anchor="middle" font-weight="bold" fill="#2c2c2a" >Predict</text><text x="485.0" y="93.76" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >attends to all</text><text x="485.0" y="113.56" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >of its views</text>
+<rect x="590" y="40" width="170" height="90" rx="8" fill="#F3F2EC" stroke="#B4B2A9" stroke-width="1.6" stroke-dasharray="7 5"/><text x="675.0" y="67.96000000000001" font-size="18" text-anchor="middle" font-weight="bold" fill="#2c2c2a" >Sync</text><text x="675.0" y="93.76" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >project, merge,</text><text x="675.0" y="113.56" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >render back</text>
+<rect x="780" y="40" width="170" height="90" rx="8" fill="#F3F2EC" stroke="#B4B2A9" stroke-width="1.6"/><text x="865.0" y="77.86" font-size="18" text-anchor="middle" font-weight="bold" fill="#2c2c2a" >DDPM step</text><text x="865.0" y="103.66" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >for every view</text>
+<rect x="970" y="40" width="170" height="90" rx="8" fill="#F3F2EC" stroke="#B4B2A9" stroke-width="1.6"/><text x="1055.0" y="67.96000000000001" font-size="18" text-anchor="middle" font-weight="bold" fill="#2c2c2a" >Mask</text><text x="1055.0" y="93.76" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >noise the old paint,</text><text x="1055.0" y="113.56" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >paste it where P = 1</text>
+<path d="M570,85 H584" fill="none" stroke="#6d6b67" stroke-width="2" marker-end="url(#a)"/>
+<path d="M760,85 H774" fill="none" stroke="#6d6b67" stroke-width="2" marker-end="url(#a)"/>
+<path d="M950,85 H964" fill="none" stroke="#6d6b67" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1055,130 V160 H485 V134" fill="none" stroke="#6d6b67" stroke-width="2" marker-end="url(#a)"/>
+<text x="770" y="180" font-size="15" text-anchor="middle" font-weight="normal" fill="#6d6b67" >next step</text>
+<text x="400" y="226" font-size="16" text-anchor="start" font-weight="bold" fill="#2c2c2a" >Phases (noise level T → 0)</text>
+<rect x="400.0" y="238" width="148.0" height="34" fill="#cfe9df" stroke="#fff" stroke-width="2"/>
+<text x="474.0" y="261" font-size="15" text-anchor="middle" font-weight="bold" fill="#2c2c2a" >early · T→0.8T</text>
+<text x="474.0" y="298.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >mask only:</text><text x="474.0" y="317.5" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >holes grow to</text><text x="474.0" y="337.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >match old paint</text>
+<rect x="548.0" y="238" width="222.0" height="34" fill="#0f7e5c" stroke="#fff" stroke-width="2"/>
+<text x="659.0" y="261" font-size="15" text-anchor="middle" font-weight="bold" fill="#fff" >middle · 0.8T→0.5T</text>
+<text x="659.0" y="298.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >mask + sync:</text><text x="659.0" y="317.5" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >holes fill the same</text><text x="659.0" y="337.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >way in every view</text>
+<rect x="770.0" y="238" width="370.0" height="34" fill="#e7e6e1" stroke="#fff" stroke-width="2"/>
+<text x="955.0" y="261" font-size="15" text-anchor="middle" font-weight="bold" fill="#2c2c2a" >end · 0.5T→0</text>
+<text x="955.0" y="298.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >no mask (synced as in stage 1):</text><text x="955.0" y="317.5" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >everything is redrawn, which</text><text x="955.0" y="337.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#444441" >sharpens the stage-1 areas</text>
+</svg>

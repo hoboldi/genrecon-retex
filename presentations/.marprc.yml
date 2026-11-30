@@ -1,0 +1,6 @@
+# Marp CLI config. Run from presentations/ (npm scripts do this).
+inputDir: ./slides
+output: ./build
+themeSet: ./themes
+html: true            # allow <video> tags for embedding Manim renders
+allowLocalFiles: true # needed for local images in PDF/PPTX export
